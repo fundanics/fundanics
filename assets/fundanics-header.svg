@@ -1,14 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-  <title id="title">FUNDANICS — Independent Scientific Research Initiative</title>
-  <desc id="desc">A restrained graphite and ivory research identity with a fine orbital geometry motif.</desc>
-  <rect width="1200" height="280" fill="#111820"/>
-  <path d="M0 224H1200" stroke="#89939C" stroke-opacity=".28"/>
-  <path d="M760 140c72-82 204-82 276 0-72 82-204 82-276 0Z" fill="none" stroke="#B89B62" stroke-opacity=".62" stroke-width="1.2"/>
-  <path d="M898 35c-54 44-81 84-81 105s27 61 81 105M898 35c54 44 81 84 81 105s-27 61-81 105" fill="none" stroke="#89939C" stroke-opacity=".5" stroke-width="1"/>
-  <circle cx="898" cy="140" r="5" fill="#B89B62"/>
-  <circle cx="817" cy="140" r="2.5" fill="#E9E5DA"/>
-  <circle cx="979" cy="140" r="2.5" fill="#E9E5DA"/>
-  <text x="76" y="126" fill="#E9E5DA" font-family="Georgia, 'Times New Roman', serif" font-size="64" letter-spacing="7">FUNDANICS</text>
-  <text x="80" y="166" fill="#B89B62" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3.2">INDEPENDENT SCIENTIFIC RESEARCH INITIATIVE</text>
-  <text x="80" y="248" fill="#89939C" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2.2">THEORETICAL INQUIRY · MATHEMATICAL MODELLING · COMPUTATIONAL INVESTIGATION</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">FUNDANICS — Theoretical Physics, Mathematical Modelling, Computational Science</title>
+  <desc id="desc">A scientific ivory banner with a prominent FUNDANICS wordmark, fine coordinate lines, a spherical model, orbital curves, and gold-accented waveforms.</desc>
+  <rect width="1200" height="360" fill="#f7f7f5"/>
+
+  <!-- coordinate field -->
+  <g fill="none" stroke="#b49a5c" stroke-width="1">
+    <path d="M78 38V304M78 276H1088" opacity=".9"/>
+    <path d="M78 70h12M78 111h12M78 152h12M78 193h12M78 234h12M78 276h12"/>
+    <path d="M216 268v16M361 268v16M506 268v16M651 268v16M796 268v16M941 268v16M1086 268v16"/>
+  </g>
+  <circle cx="78" cy="276" r="10" fill="#f7f7f5" stroke="#b49a5c" stroke-width="2"/>
+  <circle cx="940" cy="276" r="4" fill="#b49a5c"/>
+  <path d="M940 48V300" stroke="#b49a5c" stroke-width="1.2" stroke-dasharray="9 8" opacity=".9"/>
+
+  <!-- wordmark -->
+  <text x="164" y="176" fill="#111820" font-family="Georgia, 'Times New Roman', serif" font-size="116" letter-spacing="13">FUNDANICS</text>
+
+  <!-- rule and central marker -->
+  <path d="M170 210H1060" stroke="#89939c" stroke-width="1" opacity=".65"/>
+  <path d="M170 210H343M437 210H1005" stroke="#b49a5c" stroke-width="4"/>
+  <circle cx="390" cy="210" r="11" fill="#c29a35"/>
+
+  <text x="154" y="246" fill="#111820" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3.2">THEORETICAL PHYSICS  ·  MATHEMATICAL MODELLING  ·  COMPUTATIONAL SCIENCE</text>
+
+  <!-- spherical model -->
+  <g transform="translate(940 196)">
+    <circle r="78" fill="#f7f7f5" stroke="#111820" stroke-width="1.5"/>
+    <ellipse rx="78" ry="30" fill="none" stroke="#89939c" stroke-width="1"/>
+    <ellipse rx="30" ry="78" fill="none" stroke="#89939c" stroke-width="1"/>
+    <ellipse rx="61" ry="78" transform="rotate(30)" fill="none" stroke="#89939c" stroke-width=".8"/>
+    <ellipse rx="61" ry="78" transform="rotate(-30)" fill="none" stroke="#89939c" stroke-width=".8"/>
+    <ellipse rx="78" ry="17" transform="rotate(-18)" fill="none" stroke="#111820" stroke-width=".8"/>
+    <path d="M-78 0H78M0-78V78" stroke="#b49a5c" stroke-width="1.2" opacity=".75"/>
+    <circle r="9" fill="#c29a35"/>
+
+    <!-- orbital arcs and nodes -->
+    <ellipse cx="4" cy="-9" rx="116" ry="55" transform="rotate(-18)" fill="none" stroke="#c29a35" stroke-width="1.8"/>
+    <ellipse cx="-22" cy="12" rx="113" ry="45" transform="rotate(20)" fill="none" stroke="#111820" stroke-width="1.2" stroke-dasharray="8 7" opacity=".8"/>
+    <circle cx="111" cy="-18" r="6" fill="#b49a5c"/>
+    <circle cx="-113" cy="32" r="6" fill="#b49a5c"/>
+  </g>
+
+  <!-- gold and grey waveforms -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M75 320C190 238 260 335 365 320C470 305 515 255 625 276C735 297 790 333 884 252C965 183 1067 213 1128 133" stroke="#c29a35" stroke-width="1.8"/>
+    <path d="M75 332C190 250 260 347 365 332C470 317 515 267 625 288C735 309 790 345 884 264C965 195 1067 225 1128 145" stroke="#89939c" stroke-width="1.1" opacity=".25"/>
+    <path d="M70 310C160 290 238 294 318 319C398 344 478 333 558 305C638 277 718 294 796 304C874 314 960 300 1040 262C1085 241 1130 212 1190 214" stroke="#111820" stroke-width="1" opacity=".48"/>
+
+    <g opacity=".55" stroke="#89939c">
+      <path d="M1028 188C1090 142 1132 126 1198 158"/><path d="M1028 194C1090 148 1132 132 1198 164"/><path d="M1028 200C1090 154 1132 138 1198 170"/><path d="M1028 206C1090 160 1132 144 1198 176"/><path d="M1028 212C1090 166 1132 150 1198 182"/>
+    </g>
+  </g>
+
+  <!-- lower left wave accent -->
+  <g fill="none" stroke="#89939c" stroke-width=".8" opacity=".38">
+    <path d="M78 267C178 232 250 258 320 292C390 326 462 340 548 300"/>
+    <path d="M78 273C178 238 250 264 320 298C390 332 462 346 548 306"/>
+    <path d="M78 279C178 244 250 270 320 304C390 338 462 352 548 312"/>
+  </g>
 </svg>
