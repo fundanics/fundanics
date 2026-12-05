@@ -61,11 +61,6 @@ FUNDANICS is guided by the following research principles:
 
 
 ---
-
-<p align="center">
-  <img src="assets/fundanics-symbol.svg" alt="FUNDANICS symbol" width="48">
-</p>
-
 <p align="center">
   <strong>FUNDANICS</strong><br>
   <sub>Scientific Research & Mathematical Exploration</sub>
