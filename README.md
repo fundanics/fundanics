@@ -35,7 +35,7 @@ FUNDANICS maintains a broad scientific scope. Its investigations are not restric
 | **Complex & Natural Systems** | Patterns, emergence, system behaviour, and relationships in nature |
 | **Scientific Methods & Technology** | Research software, visualization, modelling environments, and analytical tools |
 
-These domains describe the scope of investigation, not a claim that every area currently has an active or completed research programme.
+These domains define the scientific scope and areas of ongoing exploration.
 
 ## Research methodology
 
@@ -48,26 +48,17 @@ FUNDANICS follows a structured approach to scientific investigation:
 5. **Critical evaluation** — test internal consistency, examine uncertainty, and consider alternative explanations.
 6. **Verification requirements** — identify what evidence, independent analysis, or experimental work would be needed to support the conclusions.
 
-## Selected research
-
-- **FADH — FUNDANICS Atomic Decoupling Hypothesis:** a theoretical research manuscript investigating driven coupling modulation and its proposed implications. [View publication](https://doi.org/10.5281/zenodo.24654528).
-- **Stellar-distance investigation:** computational exploration of proposed relationships involving astronomical distance scales. [View repository](https://github.com/ontologicalcipher/stellar-scaling-model).
-- **Research software and visual tools:** computational projects and interactive environments supporting scientific investigation. [Explore projects](https://github.com/ontologicalcipher).
-
-Research materials are presented according to their current status. A hypothesis is not an established result; a mathematical derivation is conditional on its assumptions; and computational agreement alone does not establish experimental validity.
-
 ## Research standards
 
-FUNDANICS is guided by the following principles:
+FUNDANICS is guided by the following research principles:
 
 - Mathematical and logical consistency
-- Scientific accuracy and intellectual honesty
-- Transparent assumptions and methodology
-- Reproducibility and inspectable computation
-- Critical examination of proposed explanations
-- Explicit communication of uncertainty and limitations
+- Scientific accuracy and clarity
+- Transparent methodology
+- Reproducible computational work
+- Rigorous analysis and evaluation
+- Clear scientific communication
 
-Institutional affiliations, peer-review status, experimental confirmation, and other formal credentials are stated only where they are documented.
 
 ---
 
