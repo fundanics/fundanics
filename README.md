@@ -1,116 +1,81 @@
 <p align="center">
-  <img src="assets/fundanics-header.svg" alt="FUNDANICS — Theoretical Physics, Mathematical Modelling, Computational Science" width="100%">
+  <img src="assets/fundanics-header.svg" alt="FUNDANICS — Scientific Research and Mathematical Exploration" width="100%">
 </p>
 
 <p align="center">
-  <strong>Exploring ideas. Building models. Understanding the natural world.</strong>
+  <strong>Scientific Research · Theoretical Inquiry · Computational Investigation</strong>
 </p>
 
 <p align="center">
+  <a href="https://ontologicalcipher.github.io/fundanics/">Research Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://zenodo.org/records/24654528">Research Publication</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/fundanics">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://ontologicalcipher.github.io/fundanics/">Research website</a>
-  &nbsp;·&nbsp;
-  <a href="https://zenodo.org/records/24654528">Research publication</a>
 </p>
 
 ---
 
-## About FUNDANICS
+## About
 
-**FUNDANICS** is a research and scientific exploration initiative concerned with understanding the world through observation, theory, mathematics, computation, and critical inquiry.
+**FUNDANICS** is a scientific research initiative dedicated to the systematic examination of questions across the physical and mathematical sciences.
 
-Its interests are intentionally broad. They extend across the physical and mathematical sciences, the structure and behaviour of natural systems, astronomy and space, computational methods, and the development of ideas that connect different fields of knowledge.
+Its work brings together theoretical inquiry, mathematical formulation, computational modelling, and critical evaluation. The objective is to develop research that is clearly reasoned, technically documented, and open to examination.
 
-The aim is not to remain within one subject or a single research question. It is to explore meaningful questions wherever they arise, develop clear ways to investigate them, and turn promising ideas into models, analyses, tools, and research that can be examined by others.
+FUNDANICS maintains a broad scientific scope. Its investigations are not restricted to a single discipline or research question; they develop according to the problems, methods, and connections under study.
 
-## Areas of exploration
+## Research domains
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      **Physical sciences**
+| Domain | Scope |
+|---|---|
+| **Theoretical Physics** | Physical principles, interactions, dynamical systems, and theoretical frameworks |
+| **Mathematics** | Mathematical structures, analytical methods, equations, and formal derivations |
+| **Computational Science** | Numerical analysis, simulation, scientific programming, and computational experiments |
+| **Astronomy & Space Sciences** | Celestial systems, astronomical phenomena, and quantitative investigation of cosmic scales |
+| **Complex & Natural Systems** | Patterns, emergence, system behaviour, and relationships in nature |
+| **Scientific Methods & Technology** | Research software, visualization, modelling environments, and analytical tools |
 
-      Matter, energy, fields, interactions, motion, fundamental processes, and the principles used to describe nature.
-    </td>
-    <td width="50%" valign="top">
-      **Mathematics**
+These domains describe the scope of investigation, not a claim that every area currently has an active or completed research programme.
 
-      Mathematical structures, equations, modelling, analytical methods, quantitative relationships, and theoretical foundations.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      **Astronomy and space sciences**
+## Research methodology
 
-      Celestial systems, stellar phenomena, cosmic scales, astronomical data, and the mathematical study of the universe.
-    </td>
-    <td width="50%" valign="top">
-      **Computational science**
+FUNDANICS follows a structured approach to scientific investigation:
 
-      Simulation, numerical analysis, scientific programming, data-driven investigation, and reproducible computational experiments.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      **Complex and natural systems**
+1. **Problem formulation** — define the research question and its scope.
+2. **Literature and foundations** — examine established results, prior research, and relevant scientific principles.
+3. **Theoretical development** — state assumptions, define variables, and construct mathematical descriptions.
+4. **Computational investigation** — use analytical calculations, numerical methods, simulations, and available data where appropriate.
+5. **Critical evaluation** — test internal consistency, examine uncertainty, and consider alternative explanations.
+6. **Verification requirements** — identify what evidence, independent analysis, or experimental work would be needed to support the conclusions.
 
-      Patterns, structures, emergence, relationships, dynamic systems, and processes across the natural world.
-    </td>
-    <td width="50%" valign="top">
-      **Scientific technology and methods**
+## Selected research
 
-      Research software, visualization, modelling environments, analytical tools, and computational infrastructure.
-    </td>
-  </tr>
-</table>
+- **FADH — FUNDANICS Atomic Decoupling Hypothesis:** a theoretical research manuscript investigating driven coupling modulation and its proposed implications. [View publication](https://doi.org/10.5281/zenodo.24654528).
+- **Stellar-distance investigation:** computational exploration of proposed relationships involving astronomical distance scales. [View repository](https://github.com/ontologicalcipher/stellar-scaling-model).
+- **Research software and visual tools:** computational projects and interactive environments supporting scientific investigation. [Explore projects](https://github.com/ontologicalcipher).
 
-These areas describe the wider scope of interest, not a claim that every subject currently has a completed research project.
+Research materials are presented according to their current status. A hypothesis is not an established result; a mathematical derivation is conditional on its assumptions; and computational agreement alone does not establish experimental validity.
 
-## How we approach research
+## Research standards
 
-FUNDANICS values curiosity supported by disciplined investigation. Ideas should be developed in a way that makes their reasoning, assumptions, methods, and limitations open to examination.
+FUNDANICS is guided by the following principles:
 
-- **Question** — identify a meaningful problem, observation, or unexplained relationship.
-- **Understand** — examine established knowledge, prior work, and relevant evidence.
-- **Formulate** — define concepts, assumptions, variables, and mathematical descriptions.
-- **Investigate** — use analytical reasoning, computation, modelling, and available data.
-- **Challenge** — test consistency, examine uncertainty, consider alternative explanations, and identify failure conditions.
-- **Verify** — determine what further evidence or experiments would be required to support a conclusion.
+- Mathematical and logical consistency
+- Scientific accuracy and intellectual honesty
+- Transparent assumptions and methodology
+- Reproducibility and inspectable computation
+- Critical examination of proposed explanations
+- Explicit communication of uncertainty and limitations
 
-Scientific accuracy matters more than confirmation. A proposed idea is not an established result; a mathematical result is valid within its stated assumptions; and a simulation is not a substitute for experimental evidence.
-
-## Research and projects
-
-Research evolves. Some work takes the form of theoretical manuscripts, some as mathematical or computational investigations, and some as software, datasets, visualizations, and experimental proposals.
-
-A selection of current research and resources:
-
-- **FADH — FUNDANICS Atomic Decoupling Hypothesis:** a theoretical physics manuscript and research programme examining driven coupling modulation and its possible implications. [Read the publication](https://doi.org/10.5281/zenodo.24654528).
-- **Stellar-distance investigation:** computational exploration of proposed relationships involving astronomical distance scales. [Explore the repository](https://github.com/ontologicalcipher/stellar-scaling-model).
-- **Research software and visual tools:** computational environments and interactive projects supporting scientific exploration. [Explore related projects](https://github.com/ontologicalcipher).
-
-The catalogue is not limited to these examples. New questions, disciplines, and projects can be added as the work develops.
-
-## Research principles
-
-**Openness · Precision · Curiosity · Reproducibility · Critical thinking · Intellectual honesty**
-
-FUNDANICS aims to make research understandable and inspectable: explain what is known, identify what is proposed, show how results are obtained, and state what remains uncertain.
-
-It does not claim institutional affiliation, peer review, or experimental confirmation unless these are explicitly documented for the relevant work.
+Institutional affiliations, peer-review status, experimental confirmation, and other formal credentials are stated only where they are documented.
 
 ---
 
 <p align="center">
-  <img src="assets/fundanics-symbol.svg" alt="FUNDANICS symbol" width="54">
+  <img src="assets/fundanics-symbol.svg" alt="FUNDANICS symbol" width="48">
 </p>
 
 <p align="center">
   <strong>FUNDANICS</strong><br>
-  <sub>Theoretical inquiry · Mathematical exploration · Computational science</sub>
-</p>
-
-<p align="center">
-  <sub>Broad questions. Rigorous methods. Open investigation.</sub>
+  <sub>Scientific Research & Mathematical Exploration</sub>
 </p>
